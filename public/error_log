@@ -1,0 +1,98 @@
+[02-Nov-2025 15:52:40 UTC] PHP Fatal error:  Uncaught exception 'RuntimeException' with message 'Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 5.6.40.' in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/autoload.php(22): ComposerAutoloaderInit04baa661c0f7ae5c9d6dd97e2acdfc3d::getLoader()
+#2 /home/qphhnytbrb/public_html/index.php(14): require('/home/qphhnytbr...')
+#3 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php on line 22
+[02-Nov-2025 15:53:04 UTC] PHP Fatal error:  Uncaught exception 'RuntimeException' with message 'Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 5.6.40.' in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/autoload.php(22): ComposerAutoloaderInit04baa661c0f7ae5c9d6dd97e2acdfc3d::getLoader()
+#2 /home/qphhnytbrb/public_html/index.php(14): require('/home/qphhnytbr...')
+#3 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php on line 22
+[02-Nov-2025 15:57:07 UTC] PHP Fatal error:  Uncaught exception 'RuntimeException' with message 'Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 5.6.40.' in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/autoload.php(22): ComposerAutoloaderInit04baa661c0f7ae5c9d6dd97e2acdfc3d::getLoader()
+#2 /home/qphhnytbrb/public_html/index.php(14): require('/home/qphhnytbr...')
+#3 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php on line 22
+[02-Nov-2025 15:57:15 UTC] PHP Fatal error:  Uncaught exception 'RuntimeException' with message 'Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 5.6.40.' in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/autoload_real.php(25): require()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/autoload.php(22): ComposerAutoloaderInit04baa661c0f7ae5c9d6dd97e2acdfc3d::getLoader()
+#2 /home/qphhnytbrb/public_html/index.php(14): require('/home/qphhnytbr...')
+#3 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/composer/platform_check.php on line 22
+[02-Nov-2025 15:59:33 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/qphhnytbrb/public_html/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[02-Nov-2025 15:59:39 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/qphhnytbrb/public_html/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[02-Nov-2025 16:00:14 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/qphhnytbrb/public_html/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[02-Nov-2025 16:00:31 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/qphhnytbrb/public_html/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[02-Nov-2025 16:04:13 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/qphhnytbrb/public_html/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/qphhnytbrb/api.kondwanikawere.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
